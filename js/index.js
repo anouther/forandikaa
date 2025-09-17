@@ -14,3 +14,4 @@ textElements.forEach((element) => {
   element.style.animationDelay = `${randomDelay}s`;
 });
 
+
