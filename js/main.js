@@ -3,7 +3,7 @@
       const c = setTimeout(() => {
         document.body.classList.remove("not-loaded");
 
-        const titles = ('I Love You').split('');
+        const titles = ('Andikaa, i have something for you :3').split('');
         const titleElement = document.getElementById('title');
         let index = 0;
 
