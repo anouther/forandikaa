@@ -1,5 +1,5 @@
 const title = document.querySelector('.title')
-const text = 'hi andikaa, i have something for you :3'.split('')
+const text = 'hi andikaa'.split('')
 for (let index = 0; index < text.length; index++) {
   if (text[index] !== ' ') {
     title.innerHTML += `<span>${text[index]}<span/>`
